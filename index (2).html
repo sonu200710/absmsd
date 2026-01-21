@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HomeRental Application</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1d2671, #c33764);
+            color: #333;
+        }
+
+        .container {
+            width: 350px;
+            max-width: 95%;
+            margin: 50px auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #1d2671;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .header h2 {
+            margin: 0;
+        }
+
+        .header p {
+            margin: 5px 0 0;
+            font-size: 14px;
+        }
+
+        .city-box {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .city-box h3 {
+            margin-bottom: 20px;
+            color: #1d2671;
+        }
+
+        .city-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background: #c33764;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .city-btn:hover {
+            background: #a82c52;
+        }
+
+        .listings {
+            padding: 15px;
+        }
+
+        .card {
+            background: #f9f9f9;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        .card h4 {
+            margin: 0;
+            color: #1d2671;
+        }
+
+        .card p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        .call-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #1d2671;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #eee;
+            font-size: 12px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>HomeRental Application</h2>
+        <p>Hostels & Flats for Rent – Nashik & Shirpur</p>
+    </div>
+
+    <div class="city-box">
+        <h3>Select City</h3>
+        <a href="#nashik" class="city-btn">Nashik</a>
+        <a href="#shirpur" class="city-btn">Shirpur</a>
+    </div>
+
+    <div class="listings" id="nashik">
+        <h3 style="color:#1d2671;">Nashik Listings</h3>
+
+        <div class="card">
+            <h4>Om Sai Boys Hostel</h4>
+            <p>Location: College Road, Nashik</p>
+            <p>Rent: ₹3500 / month</p>
+            <p>Contact: 9876543210</p>
+            <a class="call-btn" href="tel:9876543210">Call Now</a>
+        </div>
+
+        <div class="card">
+            <h4>Shree Flats</h4>
+            <p>Location: Indira Nagar, Nashik</p>
+            <p>Rent: ₹7000 / month</p>
+            <p>Contact: 9123456789</p>
+            <a class="call-btn" href="tel:9123456789">Call Now</a>
+        </div>
+    </div>
+
+    <div class="listings" id="shirpur">
+        <h3 style="color:#1d2671;">Shirpur Listings</h3>
+
+        <div class="card">
+            <h4>Patil Hostel</h4>
+            <p>Location: Near RCPIT, Shirpur</p>
+            <p>Rent: ₹3000 / month</p>
+            <p>Contact: 9988776655</p>
+            <a class="call-btn" href="tel:9988776655">Call Now</a>
+        </div>
+
+        <div class="card">
+            <h4>Sharma Flats</h4>
+            <p>Location: Main Road, Shirpur</p>
+            <p>Rent: ₹6000 / month</p>
+            <p>Contact: 8899776655</p>
+            <a class="call-btn" href="tel:8899776655">Call Now</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 HomeRental Application<br>
+        Nashik & Shirpur
+    </div>
+
+</div>
+
+</body>
+</html>
